@@ -12,6 +12,10 @@
     "start": "node src/index.js"
   },
   "dependencies": {
+<<<<<<< HEAD
+=======
+    "axios": "^1.13.2",
+>>>>>>> a926cfa (Folder Change)
     "bcrypt": "^6.0.0",
     "cookie-parser": "^1.4.7",
     "cors": "^2.8.5",
